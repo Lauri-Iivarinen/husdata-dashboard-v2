@@ -1,12 +1,19 @@
-dont install
+# Husdata H60 Gateway dashboard and statistics app #
 
-custom browser dashboard for
+Custom browser dashboard for:
 
 https://husdata.se/docs/h60-manual/product-overview/
 
-full setup will require raspberrypi which is setup on the same network with the H60
+# Why #
+Goal was to create as much by hand as possible to minimize libraries, so that updating software if nescessary is easy and possbile, and will not run into version incompatability issues.
 
-minimize libraries so updating software if nescessary is easy and possbile, and will not run into version incompatabilities
+# Graphs #
+Graphs are generated in components and utilise SVG elements for interactive user experience, they do not use any external NPM libraries.
 
-todo:
-react env to decide if using container?
+# Screenshots #
+TBD
+
+# TODO #
+Todo list is for potential further development, right now the user is satisfied.
+- Pie chart
+- Mobile UI improvements
