@@ -24,7 +24,6 @@ export const Dashboard: React.FC<PageProps> = ({notify}) =>
     const setpointCode = '2205'
 
     const fetchPumpData = async () => {
-        console.log(`bäkkäri ${backendUrl}`)
         try {
             const response = await fetch(`${backendUrl}/api/getData`)
             const result: PumpCode[] = await response.json()
