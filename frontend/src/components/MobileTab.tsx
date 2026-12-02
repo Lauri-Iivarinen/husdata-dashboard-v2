@@ -123,7 +123,7 @@ export const MobileTab = ({ _tabs}: TabProps) =>
             <div style={{ display: 'block', width: '100%' }}>
                 {tabs.map(({ Component, title }, i) => {
                     if (i === active) return <Component key={i} notify={displayNotification}></Component>
-                    return <div></div>
+                    return <div key={i}></div>
                 })}
             </div>
         </div>

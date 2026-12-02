@@ -110,7 +110,7 @@ def get_electricity_price(page):
 
 @app.route('/api/updatelog')
 def get_update_log():
-    update = 'Started new logging cycle for backend.'
+    update = 'Improved http fetching for improved stability.'
     return update
 
 @app.route('/system/log')
